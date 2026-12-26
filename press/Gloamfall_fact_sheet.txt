@@ -1,0 +1,45 @@
+GLOAMFALL: FACT SHEET
+
+Game: Gloamfall
+Developer and publisher: FormulasGames, a one-person studio from Argentina
+Genre: action roguelike (a dungeon crawler with twin-stick combat and action-RPG loot)
+Platforms: PC (Windows, on Steam) and Android (on Google Play)
+Release: Android, October 24, 2026. Steam, November 5, 2026, in Early Access
+Price: US$6.99 on Steam, with a free demo. On Android it is free to try and one purchase opens the full game
+Players: one, or two in co-op (one screen, local network, online)
+Languages: English, Spanish, Portuguese (Brazil), Russian, Turkish, Indonesian, Simplified Chinese, Japanese, Korean
+
+IN ONE LINE
+A dark-fantasy pixel-art roguelike with twin-stick combat and action-RPG loot, for one or two players.
+
+IN ONE PARAGRAPH
+The Saint has fallen, and the Gloam, a creeping dusk, is swallowing the kingdom of Vaelmoor. You are the Ashborn, a hero rekindled at the hearth of Emberhold, the last town still burning. Descend with your hero's own weapon, dodge storms of bolts, take whatever the dungeon offers, and bring the loot home. Weapons last one run; the armor you forge stays with you.
+
+WHAT IS IN IT
+- 7 acts and 14 biomes. At the end of each act you choose which of two worlds comes next
+- 43 bosses: 15 lords with three phases each, 14 mini-bosses, and 14 more behind portals and in the dark
+- 91 weapons in 15 families, each with its own rarity and powers
+- 24 armor sets that show on the hero piece by piece, and 25 legendary items
+- 6 heroes with their own skills and skill trees, one of them hidden
+- 10 levels of difficulty
+- Six worlds behind portals that have nothing to do with the kingdom
+- Two-player co-op on one screen, over a local network, or online with a join code
+
+THE FREE DEMO ON STEAM
+The first two acts, with the Ashen Knight, the Wayward Ranger and the Ember Witch.
+
+LATEST UPDATE: THE BRUTAL OVERHAUL (DECEMBER 2026)
+New scenery in all 14 biomes and in the worlds behind the portals, new attacks and effects, 24 armor sets that show on the hero, new running animations and a new interface.
+https://store.steampowered.com/news/app/5371080/view/756205396310362227
+
+LINKS
+Steam: https://store.steampowered.com/app/5371080/
+Free demo: https://store.steampowered.com/app/5487300/
+Google Play: https://play.google.com/store/apps/details?id=com.gloamfallstudio.gloamfall
+Trailer: https://www.youtube.com/watch?v=Lfdt4rj1P3k
+
+TRAILER MUSIC
+"Dragged Through Hellfire (Abomination)" by Zander Noriega, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), edited for the trailer.
+
+CONTACT
+Rafa, FormulasGames: formulasgamesok@gmail.com

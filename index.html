@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gloamfall, official site and press kit</title>
+<meta name="description" content="Gloamfall is a dark-fantasy pixel-art roguelike with twin-stick combat and action-RPG loot, for one or two players. On Steam and Android. Free demo.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gloamfall">
+<meta property="og:description" content="A dark-fantasy pixel-art roguelike with twin-stick combat and action-RPG loot, for one or two players. Free demo on Steam.">
+<meta property="og:url" content="https://formulasgames.github.io/">
+<meta property="og:site_name" content="FormulasGames">
+<meta property="og:image" content="https://formulasgames.github.io/assets/og.jpg">
+<meta property="og:image:alt" content="Gloamfall: the logo over the knight and the castle at dusk">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#120908">
+<link rel="canonical" href="https://formulasgames.github.io/">
+<link rel="icon" href="assets/icon-48.png" sizes="48x48">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoGame","name":"Gloamfall","description":"A dark-fantasy pixel-art roguelike with twin-stick combat and action-RPG loot, for one or two players.","genre":["Action roguelike","Dungeon crawler","Action RPG"],"gamePlatform":["PC","Android"],"operatingSystem":["Windows","Android"],"applicationCategory":"Game","author":{"@type":"Organization","name":"FormulasGames"},"publisher":{"@type":"Organization","name":"FormulasGames"},"datePublished":"2026-10-24","playMode":["SinglePlayer","CoOp"],"sameAs":["https://store.steampowered.com/app/5371080/","https://play.google.com/store/apps/details?id=com.gloamfallstudio.gloamfall"]}
+</script>
+<style>
+@font-face{font-family:"Pixelify Sans";src:url(assets/PixelifySans.ttf) format("truetype");font-weight:400 700;font-display:swap}
+:root{color-scheme:dark;--night:#120908;--earth:#23110d;--ember:#ff8a2a;--gold:#ffcf4a;--bone:#f3e4cd;--smoke:#cfae98;--fern:#6f8f3d;--page:#ead9bd;--ink:#2a1510}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--night);color:var(--bone);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h2,h3,.btn,nav,.tag{font-family:"Pixelify Sans","Segoe UI",sans-serif;font-weight:600;letter-spacing:.01em}
+h2{font-size:clamp(32px,4.4vw,52px);line-height:1.08;margin:0 0 .5em}
+h3{font-size:clamp(27px,3.1vw,38px);line-height:1.12;margin:0 0 .4em;color:var(--gold)}
+p{margin:0 0 1em;max-width:62ch}
+a{color:var(--gold)}
+img,video{display:block;max-width:100%}
+.in{max-width:1320px;margin:0 auto;padding:clamp(48px,7vw,104px) max(5vw,20px)}
+.px{image-rendering:pixelated}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+
+/* the first screen is the game's own title screen */
+header{position:relative;min-height:min(100vh,1080px);min-height:min(100svh,1080px);display:grid;align-content:start;justify-items:center;text-align:center;background:var(--night);overflow:hidden}
+header .scene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%;image-rendering:pixelated}
+header::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(18,9,8,.5),rgba(18,9,8,0) 34%,rgba(18,9,8,0) 78%,var(--night));pointer-events:none}
+nav,.hero{position:relative;z-index:1}
+nav{display:flex;gap:clamp(18px,3vw,40px);justify-content:center;padding:20px 16px 0;font-size:19px}
+nav a{color:var(--bone);text-decoration:none;padding:8px 2px;text-shadow:0 2px 0 #120908}
+nav a:hover{color:var(--gold)}
+.hero{padding:clamp(20px,5vh,64px) 20px 0;display:grid;justify-items:center}
+.hero h1{margin:0}
+.hero h1 img{width:min(812px,92vw);height:auto;filter:drop-shadow(0 3px 0 rgba(18,9,8,.75))}
+.tag{font-size:clamp(23px,2.7vw,34px);line-height:1.2;margin:clamp(14px,3vh,30px) 0 6px;text-shadow:0 2px 0 #120908,0 0 18px #120908}
+.tag span{display:inline-block}
+.sub{max-width:none;margin:4px 0 clamp(16px,3vh,28px);padding:4px 16px 6px;background:rgba(18,9,8,.66)}
+.row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.btn{display:inline-block;min-height:48px;padding:11px 24px 13px;font-size:21px;line-height:1.15;text-decoration:none;color:var(--bone);background:#3a1a12;border:0;cursor:pointer;
+ box-shadow:0 -4px 0 #7a3b22,0 4px 0 #1b0b08,-4px 0 0 #54281a,4px 0 0 #54281a;margin:4px}
+.btn:hover{background:#4f2417}
+.btn.go{background:var(--ember);color:#241009;box-shadow:0 -4px 0 #ffcb6b,0 4px 0 #8f3a0c,-4px 0 0 #d9641a,4px 0 0 #d9641a}
+.btn.go:hover{background:#ffa040}
+
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(28px,4.5vw,68px);align-items:center}
+.story p{font-size:clamp(19px,1.75vw,23px);line-height:1.5}
+.story p:last-child{margin:0}
+
+/* the fourteen biomes: one column an act, its two worlds one above the other */
+.acts{background:var(--earth)}
+.acts .in{padding-bottom:clamp(24px,3vw,40px)}
+.acts .in p{margin:0}
+.wall{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));grid-template-rows:auto auto;grid-auto-flow:column;margin:0;padding:0;list-style:none}
+.wall li{position:relative;aspect-ratio:4/5;overflow:hidden}
+.wall img{width:100%;height:100%;object-fit:cover}
+.wall span{position:absolute;inset:auto 0 0;padding:46px 12px 12px;font:600 clamp(16px,1.35vw,22px)/1.15 "Pixelify Sans","Segoe UI",sans-serif;background:linear-gradient(rgba(18,9,8,0),rgba(18,9,8,.86));text-shadow:0 2px 0 #120908}
+
+.film{background:var(--earth)}
+.film button{position:relative;display:block;width:100%;padding:0;border:0;background:none;cursor:pointer;aspect-ratio:16/9}
+.film img{width:100%;height:100%;object-fit:cover}
+.film button::after{content:"";position:absolute;left:50%;top:50%;width:96px;height:96px;margin:-48px 0 0 -48px;background:var(--ember);box-shadow:0 -6px 0 #ffcb6b,0 6px 0 #8f3a0c,-6px 0 0 #d9641a,6px 0 0 #d9641a}
+.film button::before{content:"";position:absolute;z-index:1;left:50%;top:50%;margin:-22px 0 0 -12px;border:solid transparent;border-width:22px 0 22px 32px;border-left-color:#241009}
+.film iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+.small{font-size:14px;color:var(--smoke);margin:14px 0 0}
+
+.feat{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(24px,4.5vw,68px);align-items:center;margin-bottom:clamp(52px,7vw,104px)}
+.feat:last-child{margin-bottom:0}
+.feat:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
+.feat:nth-child(even) .pic{order:2}
+.pic{background:var(--earth);box-shadow:0 -4px 0 #54281a,0 4px 0 #1b0b08,-4px 0 0 #3a1a12,4px 0 0 #3a1a12}
+.pic video,.pic img{width:100%;height:auto}
+.pic.tall{width:min(100%,688px);justify-self:center}
+
+.shots{background:var(--earth)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.grid a{display:block}
+.grid img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.grid a:hover img{outline:4px solid var(--ember)}
+
+/* the press kit reads like a printed sheet */
+.press{background:var(--page);color:var(--ink)}
+.press a{color:#8a2f0a}
+.press .cols{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(32px,6vw,84px)}
+.press h3{color:var(--ink);font-size:26px;margin-top:0}
+dl{margin:0;display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr)}
+dt,dd{margin:0;padding:11px 0;border-top:2px solid #cdb68f}
+dt{font-weight:600;padding-right:18px}
+.press ul{list-style:none;margin:0 0 28px;padding:0}
+.press li{padding:10px 0;border-top:2px solid #cdb68f}
+.press li span{display:block;font-size:15px;color:#5f4535}
+.press .btn{color:#241009;margin:4px 4px 26px}
+.press .btn:hover{color:#241009}
+footer{background:var(--night)}
+footer .in{padding-block:44px;display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;color:var(--smoke);font-size:15px}
+footer p{margin:0}
+
+@media(max-width:860px){
+ .story,.feat,.feat:nth-child(even),.press .cols{grid-template-columns:minmax(0,1fr)}
+ .feat:nth-child(even) .pic{order:0}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .wall{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;grid-auto-flow:row}
+ .wall li{aspect-ratio:1}
+ .wall span{font-size:20px}
+}
+@media(max-width:560px){
+ .hero .row{display:grid;justify-items:stretch;gap:12px}
+ .film button::after{width:72px;height:72px;margin:-36px 0 0 -36px}
+ .film button::before{margin:-17px 0 0 -9px;border-width:17px 0 17px 25px}
+ dl{display:block}dt{padding-bottom:0}dd{border:0;padding-top:0}
+}
+@media(max-aspect-ratio:4/5){header .scene{object-position:39% 62%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header id="top">
+ <video class="scene" id="scene" muted loop playsinline preload="none" poster="assets/castle_wide.webp" aria-hidden="true" tabindex="-1"></video>
+ <nav aria-label="Sections"><a href="#trailer">Trailer</a><a href="#game">The game</a><a href="#press">Press kit</a></nav>
+ <div class="hero">
+  <h1><img class="px" src="assets/logo.png" width="1624" height="336" alt="Gloamfall"></h1>
+  <p class="tag"><span>The Saint has fallen.</span> <span>The Gloam is rising.</span></p>
+  <p class="sub">A dark-fantasy pixel-art roguelike for one or two players, on PC and Android.</p>
+  <div class="row">
+   <a class="btn go" href="https://store.steampowered.com/app/5487300/">Play the free demo</a>
+   <a class="btn" href="https://store.steampowered.com/app/5371080/">Full game on Steam</a>
+   <a class="btn" href="https://play.google.com/store/apps/details?id=com.gloamfallstudio.gloamfall">Google Play</a>
+  </div>
+ </div>
+</header>
+
+<main>
+<section><div class="in story">
+ <div>
+  <p>The kingdom of Vaelmoor is drowning in a creeping dusk. You are the Ashborn, a hero rekindled at the hearth of Emberhold, the last town still burning.</p>
+  <p>Descend with your hero's own weapon, dodge storms of bolts, take whatever the dungeon offers, and bring the loot home.</p>
+ </div>
+ <div class="pic"><video muted loop playsinline preload="none" width="1280" height="720" poster="assets/town.webp" data-src="assets/town.mp4" aria-label="The knight by the great fire of Emberhold"></video></div>
+</div></section>
+
+<section class="film" id="trailer"><div class="in">
+ <h2>Trailer</h2>
+ <div id="film"><button type="button" id="play" aria-label="Play the trailer (YouTube)"><img src="assets/trailer.webp" width="1280" height="720" alt="Gloamfall, Brutal Overhaul trailer"></button></div>
+ <p class="small">Music: "Dragged Through Hellfire (Abomination)" by Zander Noriega, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, edited for the trailer.</p>
+</div></section>
+
+<section class="acts" id="game">
+ <div class="in"><h2>Seven acts, two roads through each</h2><p>At the end of each act you choose which of two worlds comes next. Each one has its own foes, hazards and lord.</p></div>
+ <ul class="wall">
+  <li><img src="assets/b_crypts.webp" width="576" height="720" loading="lazy" alt=""><span>The Sunken Crypts</span></li>
+  <li><img src="assets/b_sewers.webp" width="576" height="720" loading="lazy" alt=""><span>The Plague Sewers</span></li>
+  <li><img src="assets/b_wood.webp" width="576" height="720" loading="lazy" alt=""><span>The Blighted Wood</span></li>
+  <li><img src="assets/b_frost.webp" width="576" height="720" loading="lazy" alt=""><span>The Frostbarrow</span></li>
+  <li><img src="assets/b_cinder.webp" width="576" height="720" loading="lazy" alt=""><span>The Cinderdeep</span></li>
+  <li><img src="assets/b_citadel.webp" width="576" height="720" loading="lazy" alt=""><span>The Fallen Citadel</span></li>
+  <li><img src="assets/b_cathedral.webp" width="576" height="720" loading="lazy" alt=""><span>The Sunless Cathedral</span></li>
+  <li><img src="assets/b_mire.webp" width="576" height="720" loading="lazy" alt=""><span>The Drowned Mire</span></li>
+  <li><img src="assets/b_garden.webp" width="576" height="720" loading="lazy" alt=""><span>The Crimson Garden</span></li>
+  <li><img src="assets/b_reach.webp" width="576" height="720" loading="lazy" alt=""><span>The Obsidian Reach</span></li>
+  <li><img src="assets/b_wastes.webp" width="576" height="720" loading="lazy" alt=""><span>The Sunscorched Wastes</span></li>
+  <li><img src="assets/b_stormspire.webp" width="576" height="720" loading="lazy" alt=""><span>The Stormspire</span></li>
+  <li><img src="assets/b_trench.webp" width="576" height="720" loading="lazy" alt=""><span>The Abyssal Trench</span></li>
+  <li><img src="assets/b_necropolis.webp" width="576" height="720" loading="lazy" alt=""><span>The Ashen Necropolis</span></li>
+ </ul>
+</section>
+
+<section><div class="in">
+ <div class="feat">
+  <div class="pic"><video muted loop playsinline preload="none" width="1280" height="720" poster="assets/arsenal.webp" data-src="assets/arsenal.mp4" aria-label="A hero fights in the Sunscorched Wastes"></video></div>
+  <div><h3>A new arsenal every run</h3><p>Swords, scythes, war gauntlets, crossbows, staves, black-powder guns: 91 weapons in 15 families. Each one rolls its own rarity and powers, and none of them outlives the run.</p></div>
+ </div>
+ <div class="feat">
+  <div class="pic tall"><video class="px" muted loop playsinline preload="none" width="1376" height="1416" poster="assets/sets.webp" data-src="assets/sets.mp4" aria-label="Twelve heroes running, each one in a different armor set"></video></div>
+  <div><h3>Armor that stays</h3><p>What you wear comes home with you. Forge it up to +10, complete one of 24 sets, and see every piece of it on your hero.</p></div>
+ </div>
+ <div class="feat">
+  <div class="pic"><video muted loop playsinline preload="none" width="1280" height="720" poster="assets/boss.webp" data-src="assets/boss.mp4" aria-label="The fight against the Abyssal Matriarch"></video></div>
+  <div><h3>43 bosses</h3><p>Fifteen lords with three phases each, fourteen mini-bosses, and fourteen more behind portals and in the dark.</p></div>
+ </div>
+ <div class="feat">
+  <div class="pic"><video muted loop playsinline preload="none" width="1280" height="720" poster="assets/portals.webp" data-src="assets/portals.mp4" aria-label="A fight in one of the worlds behind the portals"></video></div>
+  <div><h3>Worlds that don't belong</h3><p>Cracked walls, hidden rooms, and portals to six worlds that have nothing to do with the kingdom.</p></div>
+ </div>
+ <div class="feat">
+  <div class="pic"><video muted loop playsinline preload="none" width="1280" height="720" poster="assets/duo.webp" data-src="assets/duo.mp4" aria-label="Two heroes against Sir Caedric"></video></div>
+  <div><h3>Bring a friend</h3><p>Two-player co-op on one screen, over your local network, or online with a join code. When your partner falls, stand close to bring them back.</p></div>
+ </div>
+</div></section>
+
+<section class="shots"><div class="in">
+ <h2>Screenshots</h2>
+ <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="press" id="press"><div class="in">
+ <h2>Press kit</h2>
+ <div class="cols">
+  <dl>
+   <dt>Game</dt><dd>Gloamfall</dd>
+   <dt>Developer and publisher</dt><dd>FormulasGames, a one-person studio from Argentina</dd>
+   <dt>Genre</dt><dd>Action roguelike: a dungeon crawler with twin-stick combat and action-RPG loot</dd>
+   <dt>Platforms</dt><dd>PC (Windows, on Steam) and Android (on Google Play)</dd>
+   <dt>Release</dt><dd>Android: October 24, 2026<br>Steam: November 5, 2026, in Early Access</dd>
+   <dt>Price</dt><dd>Steam: US$6.99, with a free demo<br>Android: free to try, one purchase opens the full game</dd>
+   <dt>Players</dt><dd>One, or two in co-op (one screen, local network, online)</dd>
+   <dt>Languages</dt><dd>English, Spanish, Portuguese (Brazil), Russian, Turkish, Indonesian, Simplified Chinese, Japanese, Korean</dd>
+   <dt>Latest update</dt><dd>The <a href="https://store.steampowered.com/news/app/5371080/view/756205396310362227">Brutal Overhaul</a>, December 2026: new scenery in all 14 biomes, new attacks and effects, 24 armor sets that show on the hero, new running animations and a new interface</dd>
+   <dt>Links</dt><dd><a href="https://store.steampowered.com/app/5371080/">Steam</a>, <a href="https://store.steampowered.com/app/5487300/">free demo</a>, <a href="https://play.google.com/store/apps/details?id=com.gloamfallstudio.gloamfall">Google Play</a>, <a href="https://www.youtube.com/watch?v=Lfdt4rj1P3k">trailer</a></dd>
+  </dl>
+  <div>
+   <a class="btn go" href="press/Gloamfall_PressKit.zip" download>Download all (ZIP, 94 MB)</a>
+   <ul>
+    <li><a href="press/logo/gloamfall_logo_3248x672.png">Logo</a><span>PNG with transparency, 3248 x 672</span></li>
+    <li><a href="press/key_art/gloamfall_key_art_3840x2160.png">Key art</a><span>PNG, 3840 x 2160, without the logo</span></li>
+    <li><a href="press/key_art/gloamfall_key_art_logo_1232x706.png">Key art with the logo</a><span>PNG, 1232 x 706</span></li>
+    <li><a href="press/key_art/gloamfall_vertical_600x900.png">Vertical cover</a><span>PNG, 600 x 900</span></li>
+    <li><a href="#grid">Screenshots</a><span>PNG, 1920 x 1080: open any of them above</span></li>
+    <li>Gameplay clips<span>1080p at 60 fps, no sound: inside the ZIP</span></li>
+   </ul>
+   <h3>Contact</h3>
+   <p>Rafa, FormulasGames<br><a href="mailto:formulasgamesok@gmail.com">formulasgamesok@gmail.com</a></p>
+  </div>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="in">
+ <p>© 2026 FormulasGames</p>
+ <p><a href="https://store.steampowered.com/app/5371080/">Steam</a> &nbsp; <a href="https://play.google.com/store/apps/details?id=com.gloamfallstudio.gloamfall">Google Play</a> &nbsp; <a href="mailto:formulasgamesok@gmail.com">Contact</a></p>
+</div></footer>
+
+<script>
+{
+ const $ = s => document.querySelector(s), calm = matchMedia('(prefers-reduced-motion: reduce)').matches, tall = matchMedia('(max-aspect-ratio: 4/5)');
+ const shots = [['01_astral', 'A fight in the Astral world'], ['02_malgrave', 'Malgrave, the Ash Regent'], ['03_frostbarrow', 'A fight in the Frostbarrow'], ['04_queen_isaure', 'Queen Isaure, the Rose That Bled'],
+  ['05_citadel', 'A fight in the Fallen Citadel'], ['06_gilded', 'A fight in the Gilded world'], ['07_crypts', 'A fight in the Sunken Crypts'], ['08_coop_crypts', 'Two players in the Sunken Crypts'], ['09_coop_sir_caedric', 'Two players against Sir Caedric']];
+ $('#grid').innerHTML = shots.map(([f, t]) => `<a href="press/screenshots/${f}.png"><img src="assets/s_${f}.webp" width="960" height="540" loading="lazy" alt="${t}"></a>`).join('');
+ const scene = $('#scene'), pick = () => { const k = tall.matches ? 'tall' : 'wide'; if (scene.dataset.k === k) return; scene.dataset.k = k; scene.poster = `assets/castle_${k}.webp`; if (!calm) { scene.src = `assets/castle_${k}.mp4`; scene.play().catch(() => {}) } };
+ pick(); tall.addEventListener('change', pick);
+ const seen = new IntersectionObserver(es => es.forEach(e => { const v = e.target; if (e.isIntersecting) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}) } else v.pause() }), { rootMargin: '120px' });
+ if (!calm) document.querySelectorAll('video[data-src]').forEach(v => seen.observe(v)); else document.querySelectorAll('video[data-src]').forEach(v => { v.controls = true; v.src = v.dataset.src });
+ $('#play').addEventListener('click', () => { const f = document.createElement('iframe'); f.src = 'https://www.youtube-nocookie.com/embed/Lfdt4rj1P3k?autoplay=1'; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.title = 'Gloamfall trailer'; $('#film').replaceChildren(f) });
+}
+</script>
+</body>
+</html>
