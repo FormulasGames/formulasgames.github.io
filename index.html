@@ -20,6 +20,9 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"VideoGame","name":"Gloamfall","description":"A dark-fantasy pixel-art roguelike with twin-stick combat and action-RPG loot, for one or two players.","genre":["Action roguelike","Dungeon crawler","Action RPG"],"gamePlatform":["PC","Android"],"operatingSystem":["Windows","Android"],"applicationCategory":"Game","author":{"@type":"Organization","name":"FormulasGames"},"publisher":{"@type":"Organization","name":"FormulasGames"},"datePublished":"2026-10-24","playMode":["SinglePlayer","CoOp"],"sameAs":["https://store.steampowered.com/app/5371080/","https://play.google.com/store/apps/details?id=com.gloamfallstudio.gloamfall"]}
 </script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What kind of game is it?","acceptedAnswer":{"@type":"Answer","text":"Gloamfall is a roguelike seen from above, with loot in the style of Diablo. You clear rooms, dodge bolts and find weapons that last one run. The armor you find comes home with you, and your hero is stronger the next time."}},{"@type":"Question","name":"Is there co-op?","acceptedAnswer":{"@type":"Answer","text":"Yes, for two players: on one screen, over your local network, or online with a join code. Co-op is in the full game, not in the demo."}},{"@type":"Question","name":"Is there a free demo?","acceptedAnswer":{"@type":"Answer","text":"Yes, on Steam, with the first two acts and three heroes. On Android the download is free and has the same two acts to try."}},{"@type":"Question","name":"Does it work with a controller?","acceptedAnswer":{"@type":"Answer","text":"Yes, fights and menus. You can also play with mouse and keyboard, and with touch controls on Android."}},{"@type":"Question","name":"Do I lose my gear when I fall?","acceptedAnswer":{"@type":"Answer","text":"No. You lose the weapons of that run and half of the gold you carry. Your armor and your hero's level stay."}},{"@type":"Question","name":"Is it finished?","acceptedAnswer":{"@type":"Answer","text":"It has been in Early Access on Steam since November 5, 2026. All seven acts can be played from start to end, and I keep improving the game with what players tell me."}},{"@type":"Question","name":"Which languages does it have?","acceptedAnswer":{"@type":"Answer","text":"English, Spanish, Portuguese (Brazil), Russian, Turkish, Indonesian, Simplified Chinese, Japanese and Korean."}},{"@type":"Question","name":"Who makes it?","acceptedAnswer":{"@type":"Answer","text":"I do. I'm Rafa, and I make Gloamfall on my own in Argentina, as FormulasGames."}}]}
+</script>
 <style>
 @font-face{font-family:"Pixelify Sans";src:url(assets/PixelifySans.ttf) format("truetype");font-weight:400 700;font-display:swap}
 :root{color-scheme:dark;--night:#120908;--earth:#23110d;--ember:#ff8a2a;--gold:#ffcf4a;--bone:#f3e4cd;--smoke:#cfae98;--fern:#6f8f3d;--page:#ead9bd;--ink:#2a1510}
@@ -92,6 +95,10 @@ nav a:hover{color:var(--gold)}
 .grid img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
 .grid a:hover img{outline:4px solid var(--ember)}
 
+.qa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(26px,3vw,44px) clamp(28px,5vw,80px)}
+.qa h3{font-size:clamp(23px,2.1vw,29px);margin-bottom:.3em}
+.qa p{margin:0}
+
 /* the press kit reads like a printed sheet */
 .press{background:var(--page);color:var(--ink)}
 .press a{color:#8a2f0a}
@@ -110,7 +117,7 @@ footer .in{padding-block:44px;display:flex;flex-wrap:wrap;gap:12px 32px;justify-
 footer p{margin:0}
 
 @media(max-width:860px){
- .story,.feat,.feat:nth-child(even),.press .cols{grid-template-columns:minmax(0,1fr)}
+ .story,.feat,.feat:nth-child(even),.press .cols,.qa{grid-template-columns:minmax(0,1fr)}
  .feat:nth-child(even) .pic{order:0}
  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
  .wall{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;grid-auto-flow:row}
@@ -131,7 +138,7 @@ footer p{margin:0}
 
 <header id="top">
  <video class="scene" id="scene" muted loop playsinline preload="none" poster="assets/castle_wide.webp" aria-hidden="true" tabindex="-1"></video>
- <nav aria-label="Sections"><a href="#trailer">Trailer</a><a href="#game">The game</a><a href="#press">Press kit</a></nav>
+ <nav aria-label="Sections"><a href="#trailer">Trailer</a><a href="#game">The game</a><a href="#questions">Questions</a><a href="#press">Press kit</a></nav>
  <div class="hero">
   <h1><img class="px" src="assets/logo.png" width="1624" height="336" alt="Gloamfall"></h1>
   <p class="tag"><span>The Saint has fallen.</span> <span>The Gloam is rising.</span></p>
@@ -205,6 +212,20 @@ footer p{margin:0}
 <section class="shots"><div class="in">
  <h2>Screenshots</h2>
  <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="questions"><div class="in">
+ <h2>Questions</h2>
+ <div class="qa">
+  <div><h3>What kind of game is it?</h3><p>Gloamfall is a roguelike seen from above, with loot in the style of Diablo. You clear rooms, dodge bolts and find weapons that last one run. The armor you find comes home with you, and your hero is stronger the next time.</p></div>
+  <div><h3>Is there co-op?</h3><p>Yes, for two players: on one screen, over your local network, or online with a join code. Co-op is in the full game, not in the demo.</p></div>
+  <div><h3>Is there a free demo?</h3><p>Yes, on Steam, with the first two acts and three heroes. On Android the download is free and has the same two acts to try.</p></div>
+  <div><h3>Does it work with a controller?</h3><p>Yes, fights and menus. You can also play with mouse and keyboard, and with touch controls on Android.</p></div>
+  <div><h3>Do I lose my gear when I fall?</h3><p>No. You lose the weapons of that run and half of the gold you carry. Your armor and your hero's level stay.</p></div>
+  <div><h3>Is it finished?</h3><p>It has been in Early Access on Steam since November 5, 2026. All seven acts can be played from start to end, and I keep improving the game with what players tell me.</p></div>
+  <div><h3>Which languages does it have?</h3><p>English, Spanish, Portuguese (Brazil), Russian, Turkish, Indonesian, Simplified Chinese, Japanese and Korean.</p></div>
+  <div><h3>Who makes it?</h3><p>I do. I'm Rafa, and I make Gloamfall on my own in Argentina, as FormulasGames.</p></div>
+ </div>
 </div></section>
 
 <section class="press" id="press"><div class="in">
